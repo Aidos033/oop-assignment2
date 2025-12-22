@@ -4,7 +4,7 @@ public class Sport {
     private int Maxathlete;
 
     public void setSport (String Sportname, String Sporttype, int Maxathlete) {
-        System.out.println("\n===SPORT===");
+        System.out.println("\n----SPORT----");
         System.out.println("Sportname: " + Sportname);
         this.Sportname=Sportname;
 

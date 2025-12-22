@@ -13,14 +13,12 @@ public class Main {
     }
 
 
-
-
         public static void comparison(Athlete first, Athlete second) {
-            System.out.println("\n===COMPARISON OF TWO ATHLETES===");
+            System.out.println("\n----COMPARISON OF TWO ATHLETES----");
             System.out.print("comparison of two athletes age: ");
             if (first.getAge() > second.getAge()) System.out.println("First athlete older than second athlete");
             else if (first.getAge() < second.getAge()) System.out.println("Second athlete older than first athlete");
-            else System.out.println("athletes of the same age");
+             else System.out.println("athletes of the same age");
 
             System.out.print("comparison of two athletes height: ");
             if (first.getHeight() >  second.getHeight() ) System.out.println("the first athlete is taller than the second");

@@ -1,4 +1,5 @@
 public class Athlete {
+    
     private String fullname, gender, sport;
     private int age, height, mass;
     private float experienceYears;
@@ -7,7 +8,7 @@ public class Athlete {
     public int getMass() {return mass;}
     public float getExperienceYears() {return experienceYears;}
     public void setAthlete(String fullname, String gender, String sport, int age, int height, int mass, float experienceYears) {
-        System.out.println("\n===INFORMATION OF THE ATHLETES===");
+        System.out.println("\n----INFORMATION OF THE ATHLETES----");
         System.out.println("fullname: " + fullname);
         this.fullname = fullname;
         System.out.println("gender: " + gender);
@@ -25,7 +26,7 @@ public class Athlete {
     }
 
     public void setAthlete2(String fullname, String gender, String sport, int age, int height, int mass, float experienceYears) {
-        System.out.println("\n===INFORMATION OF THE SECOND ATHLETES===");
+        System.out.println("\n----INFORMATION OF THE SECOND ATHLETES----");
         System.out.println("fullname: " + fullname);
         this.fullname = fullname;
         System.out.println("gender: " + gender);
