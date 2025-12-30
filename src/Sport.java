@@ -1,17 +1,21 @@
 public class Sport {
-    private String Sportname;
-    private String Sporttype;
-    private int Maxathlete;
 
-    public void setSport (String Sportname, String Sporttype, int Maxathlete) {
-        System.out.println("\n----SPORT----");
-        System.out.println("Sportname: " + Sportname);
-        this.Sportname=Sportname;
+    private String name;
+    private String type;
+    private int maxAthletes;
 
-        System.out.println("Sporttype: " + Sporttype);
-        this.Sporttype=Sporttype;
+    public Sport(String name, String type, int maxAthletes) {
+        this.name = name;
+        this.type = type;
+        this.maxAthletes = maxAthletes;
+    }
 
-        System.out.println("Maxathlete: " + Maxathlete);
-        this.Maxathlete=Maxathlete;
+    @Override
+    public String toString() {
+        return "Sport{" +
+                "name='" + name + '\'' +
+                ", type='" + type + '\'' +
+                ", maxAthletes=" + maxAthletes +
+                '}';
     }
 }
